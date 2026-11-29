@@ -232,7 +232,7 @@ docker compose logs -f
 ```
 La aplicación web (SSR) y la API (`/api/v1/*` vía proxy de Next.js) estarán disponibles en **`http://localhost:3000`**. El puerto `:5000` de Flask permanece aislado dentro de la red interna `timba-network` (ver [`docs/DEPLOY.md`](docs/DEPLOY.md) para la configuración de Nginx en producción).
 
-### Opción B: Ejecución Local Manual (Requiere Python 3.10+ y Node.js 22 LTS)
+### Opción B: Ejecución Local Manual (Requiere Python 3.10+ y Node.js 26 LTS)
 
 | Servicio | Comando | Función |
 |---|---|---|
